@@ -1,6 +1,6 @@
 # 第 03 章：知识与记忆的形成机制
 
-[全书首页](../../README.md) · [上一章](../02-representation/README.md) · [下一章](../04-lifecycle/README.md)
+[全书首页](../../README.zh-CN.md) · [上一章](../02-representation/README.md) · [下一章](../04-lifecycle/README.md)
 
 ## 问题导读与阅读顺序
 

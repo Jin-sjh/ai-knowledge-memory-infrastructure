@@ -1,6 +1,6 @@
 # 第 02 章：信息分类体系与知识表示模型
 
-[全书首页](../../README.md) · [上一章](../01-foundations/README.md) · [下一章](../03-formation/README.md)
+[全书首页](../../README.zh-CN.md) · [上一章](../01-foundations/README.md) · [下一章](../03-formation/README.md)
 
 ## 问题导读与阅读顺序
 

@@ -1,6 +1,6 @@
 # 第 05 章：信息检索、记忆召回与上下文工程
 
-[全书首页](../../README.md) · [上一章](../04-lifecycle/README.md) · [下一章](../06-architecture/README.md)
+[全书首页](../../README.zh-CN.md) · [上一章](../04-lifecycle/README.md) · [下一章](../06-architecture/README.md)
 
 ## 问题导读与阅读顺序
 

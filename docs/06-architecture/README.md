@@ -1,6 +1,6 @@
 # 第 06 章：统一知识与记忆基础设施架构设计
 
-[全书首页](../../README.md) · [上一章](../05-retrieval-context/README.md) · [下一章](../07-engineering/README.md)
+[全书首页](../../README.zh-CN.md) · [上一章](../05-retrieval-context/README.md) · [下一章](../07-engineering/README.md)
 
 ## 问题导读与阅读顺序
 

@@ -1,6 +1,6 @@
 # 第 01 章：基础概念、理论模型与研究边界
 
-[全书首页](../../README.md) · [下一章](../02-representation/README.md)
+[全书首页](../../README.zh-CN.md) · [下一章](../02-representation/README.md)
 
 ## 问题导读与阅读顺序
 

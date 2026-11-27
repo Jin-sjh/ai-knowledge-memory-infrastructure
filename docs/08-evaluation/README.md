@@ -1,6 +1,6 @@
 # 第 08 章：评测方法、实验设计与典型应用
 
-[全书首页](../../README.md) · [上一章](../07-engineering/README.md)
+[全书首页](../../README.zh-CN.md) · [上一章](../07-engineering/README.md)
 
 ## 问题导读与阅读顺序
 

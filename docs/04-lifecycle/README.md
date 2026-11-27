@@ -1,6 +1,6 @@
 # 第 04 章：知识与记忆的生命周期及演进机制
 
-[全书首页](../../README.md) · [上一章](../03-formation/README.md) · [下一章](../05-retrieval-context/README.md)
+[全书首页](../../README.zh-CN.md) · [上一章](../03-formation/README.md) · [下一章](../05-retrieval-context/README.md)
 
 ## 问题导读与阅读顺序
 

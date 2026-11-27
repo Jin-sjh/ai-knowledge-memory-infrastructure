@@ -1,6 +1,6 @@
 # 第 07 章：技术选型、核心实现原理与架构演进
 
-[全书首页](../../README.md) · [上一章](../06-architecture/README.md) · [下一章](../08-evaluation/README.md)
+[全书首页](../../README.zh-CN.md) · [上一章](../06-architecture/README.md) · [下一章](../08-evaluation/README.md)
 
 ## 问题导读与阅读顺序
 
